@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T22:24:46.489888Z",
+  "last_updated": "2027-01-01T03:23:43.805680Z",
   "cities": [
     {
       "name": "Mumbai",
@@ -328,7 +328,7 @@
         9.9312,
         76.2673
       ],
-      "aqi": 5,
+      "aqi": 30,
       "dominant_pollutant": "o3"
     },
     {
